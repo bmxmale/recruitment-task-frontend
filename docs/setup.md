@@ -2,16 +2,17 @@
 
 Instrukcja pierwszego uruchomienia projektu lokalnie.
 
-## 1. Fork
+## 1. Generowanie repozytorium
 
-Baza do sforkowania: **https://github.com/bmxmale/recruitment-task-frontend**
+Repozytorium bazowe: **https://github.com/bmxmale/recruitment-task-frontend**
 
-Kliknij przycisk **Fork** na GitHubie, a następnie sklonuj swój fork:
+![github-template.png](github-template.png)
 
-```bash
-git clone https://github.com/<twoj-login>/recruitment-task-frontend.git
-cd recruitment-task-frontend
-```
+W celu utworzenia repozytorium na swoim koncie skorzystaj z opcji **Use this template**.
+
+Następnie sklonuj utworzone repozytorium korzystajć z polecenia `git clone`
+
+> Uwaga! Utworzone repozytorium musi być publiczne.
 
 ## 2. Instalacja zależności
 
