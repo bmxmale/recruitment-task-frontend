@@ -59,8 +59,8 @@ pnpm test
 
 ## 4. Pull Request
 
-Wypchnij branch i otwórz Pull Request z `twoj-fork:feature/comments-section` do
-`upstream:main`. W opisie PR-a umieść:
+Wypchnij branch i otwórz Pull Request np z `bmxmale:feature/comments-section` do
+`bmxmale:main`. W opisie PR-a umieść:
 
 1. **Co robi zmiana** — w 2–3 zdaniach, wysokopoziomowo.
 2. **Dlaczego tak, a nie inaczej** — uzasadnienie kluczowych decyzji (np.
